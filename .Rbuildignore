@@ -2,6 +2,7 @@
 ^\.Rproj\.user$
 ^LICENSE\.md$
 ^README\.Rmd$
+^DESIGN-2027\.md$
 ^cran-comments\.md$
 ^\.github$
 ^codecov\.yml$
